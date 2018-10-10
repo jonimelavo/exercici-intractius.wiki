@@ -26,4 +26,4 @@ SERVIR={[ofrecer Y preguntar Y llevar] [comida Y bebida Y pan] DEL restauranteX}
 
 Jon Garcia-Orad
 
-https://youtu.be/U3CGMyjzlvM
+¿que es un algoritmo?
