@@ -2,27 +2,35 @@ Poniendome a pensar , me cuesta encontrar una acción en mi día a día que no s
 
 SI QUIERO emanciparme DEBO  trabajar
 
-TRABAJAR= ( camarero)
-CAMARERO = (servir comida Y bebida Y pan, DEL restauranteX A personas)
+TRABAJAR =(camarero)
+CAMARERO ={[(ofrecer Y preguntar Y llevar)(comida Y bebida Y pan)], DEL (restauranteX) A (p)(t)=A(feedbackrestauranteX)-[(acción)y]}
 
-RESTAURANTEX= {[pizzas (A, B, C....)X], [carnes (A, B, C...)X], [pastas (A, B, C....)X], [pescado (A, B, C....)X], [entrantes (A, B, C....)X][postres (A, B, C....)X], [vinos (A, B, C....)X], [refrescos (A, B, C....)X], [cocktails (A, B, C....)X], [pan]}
+   y=(compañeros añadidos)
+  
+   acción= [(mueca) o (grito) o (risalocada) o (robarcomida/bebida) o (robarpropina)]
+
+   A= Alienage
+
+   t=(tiempo)
+
+   OFRECER= {lista[restauranteX]Z}
+        
+   PREGUNTAR={seleccionar [ofrecer]Z}
+
+   LLEVAR= {[ir Y pedir Y coger Y ir Y dejar][feedback]Z}
+
+                 IR={programar funciona de caminar[posicion(x,y,z)]}
+                 PEDIR={accionar softwere[restauranteX]}
+                 DEJAR/COGER={programar funcionamiento motora[(rotacion)(posicion)(x,y,z)][huesos(1,2,3..),articulación(1,2,3..),músculos(1,2,3...)]}
+
+restauranteX= {[pizzas (A, B, C....)X], [carnes (A, B, C...)X], [pastas (A, B, C....)X], [pescado (A, B, C....)X], [entrantes (A, B, C....)X][postres (A, B, C....)X], [vinos (A, B, C....)X], [refrescos (A, B, C....)X], [cocktails (A, B, C....)X], [pan]}
 
 COMIDA= {[pizzas (A, B, C....)X], [carnes (A, B, C...)X], [pastas (A, B, C....)X], [pescado (A, B, C....)X], [entrantes (A, B, C....)X][postres (A, B, C....)X],}
 
 BEBIDA={[vinos (A, B, C....)X], [refrescos (A, B, C....)X], [cocktails (A, B, C....)X], [pan]}
 
-PERSONA={[1]Z}
+P={z}personas
 
-SERVIR={[ofrecer Y preguntar Y llevar] [comida Y bebida Y pan] DEL restauranteX}
-   OFRECER= {lista[restauranteX]Z}
-        
-   PREGUNTAR={seleccionar [ofrecer]}
-
-   LLEVAR= [ir Y pedir Y coger Y ir Y dejar]
-
-                 IR={programar funciona de caminar[posicion(x,y,z)]}
-                 PEDIR={accionar softwere[restauranteX]}
-                 DEJAR/COGER={programar funcionamiento motora[(rotacion)(posicion)(x,y,z)][huesos(1,2,3..),articulación(1,2,3..),músculos(1,2,3...)]}
 
 Jon Garcia-Orad
 
