@@ -32,8 +32,10 @@ BEBIDA={[vinos (A, B, C....)X], [refrescos (A, B, C....)X], [cocktails (A, B, C.
 P=personas
 
 
+***
+
 Jon Garcia-Orad
 
-/Volumes/4TB/Jon/MASSANA/interactivo/diagrama de fluxe.jpg
+
 
 [¿que es un algoritmo?](https://youtu.be/U3CGMyjzlvM)
