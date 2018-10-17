@@ -29,9 +29,11 @@ COMIDA= {[pizzas (A, B, C....)X], [carnes (A, B, C...)X], [pastas (A, B, C....)X
 
 BEBIDA={[vinos (A, B, C....)X], [refrescos (A, B, C....)X], [cocktails (A, B, C....)X], [pan]}
 
-P={z}personas
+P=personas
 
 
 Jon Garcia-Orad
+
+/Volumes/4TB/Jon/MASSANA/interactivo/diagrama de fluxe.jpg
 
 [¿que es un algoritmo?](https://youtu.be/U3CGMyjzlvM)
