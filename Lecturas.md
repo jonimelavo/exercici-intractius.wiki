@@ -12,5 +12,6 @@ finalmente acaba recomendando tres estrategias de resistencia hacia esta tendenc
 
 
 <h2><i>Fuck off, google</i></h2>
+<h2><i>manifiesto aceleracionista</i></h2>
 
 
