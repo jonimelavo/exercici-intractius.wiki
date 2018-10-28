@@ -9,3 +9,8 @@ finalmente acaba recomendando tres estrategias de resistencia hacia esta tendenc
 <i>[La pesadilla en un mundo en red](https://www.eldiario.es/interferencias/pesadilla-mundo-red_6_412668752.html)<i><br />
 <i>[la hipotesis cibernetica](http://acuarelalibros.blogspot.com/2015/04/tiqqun-contra-el-gobierno-de-la.html)<i><br />
 <i>[Tiqqun](http://acuarelalibros.blogspot.com/search/label/Tiqqun)<i><br />
+
+
+<h2><i>Fuck off, google</i></h2>
+
+
