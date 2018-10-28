@@ -1,1 +1,1 @@
-<h1>4<SUP>to</sup>EEJERCICIO 4</H1>
+<h1>4<SUP>to</sup>EJERCICIO</H1>
