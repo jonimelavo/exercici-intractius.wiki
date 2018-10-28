@@ -1,4 +1,4 @@
-<h1>EJERCICIO 2</h1>
+<h1>2<SUP>o</sup>EJERCICIO</h1>
 <h2>ALGOREMITIZAR MI <i>CURRO</i></h2>
 <h3>INTRODUCCIÓN</h3>
 
