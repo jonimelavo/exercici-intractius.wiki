@@ -26,7 +26,7 @@ el texto concluye proponiendo tres medidas urgentes:
 * Poder de clase ,mas identidades proletarias
 ***
 
-Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el apartado 5 de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en apartado 6.
+Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el <i><b>apartado 4</i></b> de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en <i><b>apartado 5</i></b>
 
 
 [apartado 4]
