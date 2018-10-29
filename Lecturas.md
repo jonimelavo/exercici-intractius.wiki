@@ -5,7 +5,7 @@
 
 finalmente acaba recomendando tres estrategias de resistencia hacia esta tendencia, la niebla, el ritmo y la lentitud. Basandonos en estos 3 conceptos explicados en el texto debiamos llevar a cabo el ejercicio 2, en mi caso escogi <b><i>Niebla</i></b>
 
-<i>[Niebla](https://github.com/jonimelavo/exercici-intractius.wiki.git)<i><br />
+<i>[Niebla](https://github.com/jonimelavo/exercici-intractius/wiki/2)<i><br />
 <i>[La pesadilla en un mundo en red](https://www.eldiario.es/interferencias/pesadilla-mundo-red_6_412668752.html)<i><br />
 <i>[la hipotesis cibernetica](http://acuarelalibros.blogspot.com/2015/04/tiqqun-contra-el-gobierno-de-la.html)<i><br />
 <i>[Tiqqun](http://acuarelalibros.blogspot.com/search/label/Tiqqun)<i><br />
@@ -29,8 +29,8 @@ el texto concluye proponiendo tres medidas urgentes:
 Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el <i><b>apartado 4</i></b> de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en <i><b>apartado 5</i></b>
 
 
-[apartado 4]
-[apartado 5]
+[apartado 4](https://github.com/jonimelavo/exercici-intractius/wiki/4)<br />
+[apartado 5](https://github.com/jonimelavo/exercici-intractius/wiki/5)<br />
 [manifiesto acceleracionista](https://syntheticedifice.files.wordpress.com/2013/08/manifiesto-aceleracionista1.pdf)<br />
 [Henry Ford](https://www.biografiasyvidas.com/monografia/ford/)<br />
 [decodeproject](https://decodeproject.eu)<br />
