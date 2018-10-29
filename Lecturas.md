@@ -29,8 +29,8 @@ el texto concluye proponiendo tres medidas urgentes:
 Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el apartado 5 de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en apartado 6.
 
 
+[apartado 4]
 [apartado 5]
-[apartado 6]
 [manifiesto acceleracionista](https://syntheticedifice.files.wordpress.com/2013/08/manifiesto-aceleracionista1.pdf)<br />
 [Henry Ford](https://www.biografiasyvidas.com/monografia/ford/)<br />
 [decodeproject](https://decodeproject.eu)<br />
