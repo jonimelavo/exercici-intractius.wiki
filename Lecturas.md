@@ -27,10 +27,10 @@ el texto concluye proponiendo tres medidas urgentes:
 * Poder de clase ,mas identidades proletarias
 ***
 
-Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el <i><b>apartado 4</i></b> de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en <i><b>apartado 5</i></b>
+Se nos propuso en clases después de asistir a la conferencia de decodeproject y de leer el manifiesto acceleracionist que encontraremos cinco argumentos a favor y cinco en contra , de google yo lo he ubicado en el <i><b>apartado 3</i></b> de mi wiki, también como ejercicio se nos propuso hacer algo aceleracionista que lo encontrareis en <i><b>apartado 5</i></b>
 
 
-<i>[apartado 4](https://github.com/jonimelavo/exercici-intractius/wiki/4)<br /></i>
+<i>[apartado 3](https://github.com/jonimelavo/exercici-intractius/wiki/3)<br /></i>
 <i>[apartado 5](https://github.com/jonimelavo/exercici-intractius/wiki/5)<br /></i>
 <i>[manifiesto acceleracionista](https://syntheticedifice.files.wordpress.com/2013/08/manifiesto-aceleracionista1.pdf)<br /></i>
 <i>[Henry Ford](https://www.biografiasyvidas.com/monografia/ford/)<br /></i>
