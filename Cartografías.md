@@ -1,6 +1,9 @@
 <h1>EJERCICIO FINAL </H1>
 
-<h2>CARTOGRAFIAS</h2>[ver cartografía]()
+<h2>CARTOGRAFIAS</h2>
+
+[ver cartografía](https://github.com/jonimelavo/exercici-intractius/blob/master/MAPA.pdf)
+
 <h3>Introducción</h3>
 
 Todo parte del día en que se nos planteó encontrar procesos algorítmicos activos en nuestras vidas dirias.
