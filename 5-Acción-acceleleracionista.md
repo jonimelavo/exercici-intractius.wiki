@@ -1,0 +1,1 @@
+Este ejercicio va directamente vinculado con [cartografías](), ya que las cartografías han sido siempre herramientas de control sobre sociedades más pequeñas, yo trato de apropiarme de estos métodos y usarlos en favor de la creación de un sistema mas horizontal y justo para todos.
