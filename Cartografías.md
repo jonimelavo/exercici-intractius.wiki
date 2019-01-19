@@ -2,7 +2,7 @@
 
 <h2>CARTOGRAFIAS</h2>
 
-[ver cartografía](https://github.com/jonimelavo/exercici-intractius/blob/master/MAPA.pdf)
+[Ver/descargar cartografía](https://github.com/jonimelavo/exercici-intractius/blob/master/MAPA.pdf)
 
 <h3>Introducción</h3>
 
